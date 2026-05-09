@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi there, I'm **Soka180**
 
-<!--
-**soka180/soka180** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💻 About Me
+- 💡 UE Modder
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### ✔️ Things I know:
+Customs Skins
+Customs Dance
+
+### ✔️ Currently learning:
+- Customs Pickaxe
+
+---
+
+## 🌍 Languages I speak
+- 🇮🇱 **Hebrew** (mother language)  
+- 🇺🇸 **English** (natively)
+
+---
+
+## 🙋 Pronouns
+**He/Him**
+
+---
+
+## ✡️ Personal
+- I’m **Jewish**
+
+---
+
+## 📫 Contact  
+**Discord:** `itay1230141`
+
+---
+
+## 📊 GitHub Stats  
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soka180&theme=radical)
